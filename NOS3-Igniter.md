@@ -9,19 +9,28 @@
     In order to load a configuration, the user simply needs to click browse next to the current configuation box and select their desired configuation. Configuration files are simple XML documents, and are separated into two main types: the Master Config and the Spacecraft Configs. There is only one Master Config for each Simulation, but there may be multiple Spacecraft Configs.
 
 - The Master Config, contains parameters for the number of satellites being simulated, the mission start time, and links to the configs for each individual spacecraft.
+   
+![IgniterMissionConfig](https://github.com/nasa/nos3/assets/77984549/a9f37cfa-8399-408c-9dbf-39b6807c947d)
   
 - The Spacecraft Configs contain parameters to enable or disable each Application and Component, to enable the 42 GUI to view the Dynamics Sim, and options to configure Orbital X, Y, and Z parameters.
   
+![IgniterSCConfig1](https://github.com/nasa/nos3/assets/77984549/38568b28-2b94-4a2d-a2f7-4f37b7abaa39)
+![IgniterSCConfig2](https://github.com/nasa/nos3/assets/77984549/acb3fd75-2746-465f-bc77-166fe4026215)
 
     The default master configuation file is found at the path *'cfg/nos3-mission.xml'* within the base NOS3 directory and the default Spacecraft config file, which has all options enabled, is found at the path *'cfg/sc-full-config.xml'* in the base NOS3 Directory.
 
     Configurations may also be edited on the fly within the Igniter GUI before the mission is built and launched. There are buttons to Save or Save As so a user may use these edited configurations for future runs. The Spacecraft Config XML files will be saved under the same directory as the Master Config XML.
+
+![IgniterConfigTab](https://github.com/nasa/nos3/assets/77984549/0e96aca9-f946-455c-ae27-62839cb11ce7)
+
 
 ### The Build Tab
 
     The Build Tab allows the user to clean or build the flight software, ground software, or the simulator parameters separately - or all of them together - at the push of a button. It will open a terminal window to execute the command, then close it afterwards.
 
 *NOTE: In Future Versions, the terminal output will be viewable in the console output section of this tab.*
+
+![IgniterBuildTab](https://github.com/nasa/nos3/assets/77984549/8f17d22f-543f-4d32-8b56-14821b59c8b5)
 
 ### The Launch Tab
 
@@ -30,3 +39,5 @@
 *NOTE: In Future Versions, the Time Driver Output will display on this tab in the console output tab. The options below that pane will allow the user to specify a run time for the simulator in seconds, or to set a time for the simulator to automatically pause. This time is based on the system time for your machine, which is in UTC on the NOS3 VM.*
 
 *The Simulator may also be paused or resumed manually with the buttons at the bottom of the pane.*
+
+![IgniterLaunchTab](https://github.com/nasa/nos3/assets/77984549/3d377d0c-a6cc-415b-8aeb-306b6401ad61)
