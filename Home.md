@@ -18,6 +18,7 @@
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-42-Orbit-and-Attitude-Dynamics">NOS3 42 Orbit and Attitude Dynamics</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-cFS-Development">NOS3 cFS Development</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-OIPP">NOS3 OIPP</a></li>
+<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Component-Directory">NOS3 Component Directory</a></li>
 <li><a href="https://github.com/Isaacs740/nos3/wiki/Component-Development-Flow">NOS3 Component Development Flow</a></li>
 <li><a href="https://github.com/Isaacs740/nos3/wiki/CryptoLib">CryptoLib</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Igniter">NOS3 Igniter</a></li>
