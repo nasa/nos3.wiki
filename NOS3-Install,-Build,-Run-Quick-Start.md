@@ -66,7 +66,7 @@ In the NOS3 VM:
 
 Once `make prep` is run, COSMOS 5 _NOS3 Web Interface_ will start. Once `make launch` is run, cFS and 42 will launch and link in to COSMOS.
 
-
+![COSMOS5OnStart](https://github.com/nasa/nos3/assets/77984549/8666436b-8b6d-4cb2-b6df-0853f917759f)
 
 COSMOS may command cFS to send telemetry back to COSMOS by:
 
@@ -74,7 +74,7 @@ COSMOS may command cFS to send telemetry back to COSMOS by:
   1. Run `make` if needed, then `make launch`. At this point Flight Software will boot up.
   2. The terminals with cFS, along with the dynamics sim windows for 42, should show up.
   3. Once they have, for the _MISSION_INT_ interface, the _Connected?_ attribute should read `true`
-    ![COSMOS Command and Telemetry Server](https://raw.githubusercontent.com/wiki/nasa/nos3/img/COSMOS-CNT-Server.png)
+   
 2. From the _NOS3 Web Interface_, open the COSMOS _Command Sender_ and enter:
   1. In the _Command Sender_ Window, select _Target_ to be `CFS`
   2. Select _Command_ to be `TO_ENABLE_OUTPUT_CC`
@@ -83,11 +83,15 @@ COSMOS may command cFS to send telemetry back to COSMOS by:
   _Note: In current versions of NOS3, this debug output should already be set up by default. However, to enable Radio Telemetry, follow the same steps 
 except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `127.0.0.1` and the `DEST_PORT` of `5011`, of whatever values fit your setup._ 
 
-    ![COSMOS Command Sender, Enabling Telemetry](https://raw.githubusercontent.com/wiki/nasa/nos3/img/Command-Sender.png)
+    
+   ![COSMOS5RadioEnable](https://github.com/nasa/nos3/assets/77984549/cd0c795a-6af4-47dc-8f82-50167ea0907d)
+
+
 3. Notice under the _COSMOS Command and Telemetry Server_ Window that the following data fields update:
   1. `Bytes Tx` and `Cmd Pkts` should change from 0 to a positive number
   2. `Bytes Rx` and `Tlm Pkts` should start counting up as telemetry is received
-    ![COSMOS C&T Server, Bytes Transmitted and Received](https://raw.githubusercontent.com/wiki/nasa/nos3/img/COSMOS-CNT-BytesRx.png)
+       ![COSMOS5OnConnect](https://github.com/nasa/nos3/assets/77984549/839807bc-e17f-4f03-8050-50d7591d8c42)
+
 4. From the _NOS3 Web Interface_, open the COSMOS _Packet Viewer_:
   1. In the _Packet Viewer_ Window, select _Target_ to be `CFS`
   2. Select _Packet_ to be `CFE_EVS_PACKET`
@@ -95,7 +99,9 @@ except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `127.0.0.1` 
   4. Telemetry packets may be viewed for other apps, once they are commanded to send telemetry
   5. Application telemetry fields which are stale are displayed in fuscia
   _Note: The same should apply for Radio, except go to `CFS_RADIO` instead of `CFS`_
-    ![COSMOS Packet Viewer, CFEEVSPACKET](https://raw.githubusercontent.com/wiki/nasa/nos3/img/COSMOS-PacketViewer.png)
+    
+   ![COSMOS5EVSMessageRouteEnable](https://github.com/nasa/nos3/assets/77984549/f3b89d98-d03d-48b9-ad09-cb21f3651d99)
+
 
 ### Reset
 
