@@ -7,9 +7,9 @@
 <p>NOS3 serves as a baseline architecture for satellite missions, offering a robust and flexible framework that can be tailored to a specific mission. Its component-based structure facilitates integration of software modules, enabling developers to simulate spacecraft behavior, test instrument interfaces, and perform software/hardware integration. As an open-source platform, NOS3 serves as a valuable reference mission, providing teams with a flexible foundation to adapt to their mission requirements.</p>
 <h1 id="documentation" class="atx">Documentation</h1>
 <ul>
-<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Architecture">Architecture</a></li>
+<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Architecture">NOS3 Architecture</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS-Engine">NOS Engine</a></li>
-<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Ground-Systems">Ground Systems</a></li>
+<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Ground-Systems">NOS3 Ground Systems</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Install,-Build,-Run-Quick-Start">Install, Build, Run</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Components,-Repository-and-Directory-Structure">Components, Repository and Directory Structure</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Running-Executables-and-Windows">Running Executables and Windows</a></li>
