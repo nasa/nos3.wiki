@@ -9,7 +9,7 @@
 9.  [NOS3 Hardware Simulator Framework / Example Simulator](https://github.com/nasa/nos3/wiki/NOS3-Hardware-Simulator-Framework,-Example-Simulator)
 10. [NOS3 42 Orbit and Attitude Dynamics](https://github.com/nasa/nos3/wiki/NOS3-42-Orbit-and-Attitude-Dynamics)
 11. [NOS3 cFS Development](https://github.com/nasa/nos3/wiki/NOS3-cFS-Development)
-12. [NOS3 Component Directory](https://github.com/nasa/nos3/wiki/NOS3-Component-Development)
+12. [NOS3 Component Directory](https://github.com/nasa/nos3/wiki/NOS3-Component-Directory)
 13. [NOS3 Component Development Flow](https://github.com/Isaacs740/nos3/wiki/Component-Development-Flow)
 14. [NOS3 OIPP](https://github.com/nasa/nos3/wiki/NOS3-OIPP)
 15. [CryptoLib](https://github.com/Isaacs740/nos3/wiki/CryptoLib)
