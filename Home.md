@@ -20,6 +20,7 @@
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-OIPP">OIPP</a></li>
 <li><a href="https://github.com/Isaacs740/nos3/wiki/Component-Development-Flow">Component Development Flow</a></li>
 <li><a href="https://github.com/Isaacs740/nos3/wiki/CryptoLib">CryptoLib</a></li>
+<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Igniter">NOS3 Igniter</a></li>
 </ul>
 <h1 id="components" class="atx">Components</h1>
 <p>NOS3 is comprised of a number of components. These components are listed in the following table:</p>
