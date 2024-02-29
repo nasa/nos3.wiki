@@ -13,7 +13,7 @@
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Install,-Build,-Run-Quick-Start">NOS3 Install, Build, Run</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Components,-Repository-and-Directory-Structure">NOS3 Components, Repository and Directory Structure</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Running-Executables-and-Windows">NOS3 Running Executables and Windows</a></li>
-<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Workflows">Workflows</a></li>
+<li><a href="https://github.com/nasa/nos3/wiki/NOS3-Workflows">NOS3 Workflows</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-Hardware-Simulator-Framework,-Example-Simulator">NOS3 Hardware Simulator Framework / Example Simulator</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-42-Orbit-and-Attitude-Dynamics">NOS3 42 Orbit and Attitude Dynamics</a></li>
 <li><a href="https://github.com/nasa/nos3/wiki/NOS3-cFS-Development">NOS3 cFS Development</a></li>
