@@ -12,7 +12,7 @@ Note that it is assumed telemetry messages are also within range without the 0x1
   - MSGID range: 0x18C8 - 0x18CA
   - Perf_ID range: 
 * CCSDS File Delivery Protocol
-  - Protocol(s):
+  - Protocol(s): CFDP and UDP
   - MSGID range: 
   - Perf_ID Range: 
 * Coarse Sun Sensors (CSS)
