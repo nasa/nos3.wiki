@@ -15,6 +15,7 @@
 - The Spacecraft Configs contain parameters to enable or disable each Application and Component, to enable the 42 GUI to view the Dynamics Sim, and options to configure Orbital X, Y, and Z parameters.
   
 ![IgniterSCConfig1](https://github.com/nasa/nos3/assets/77984549/38568b28-2b94-4a2d-a2f7-4f37b7abaa39)
+
 ![IgniterSCConfig2](https://github.com/nasa/nos3/assets/77984549/acb3fd75-2746-465f-bc77-166fe4026215)
 
     The default master configuation file is found at the path *'cfg/nos3-mission.xml'* within the base NOS3 directory and the default Spacecraft config file, which has all options enabled, is found at the path *'cfg/sc-full-config.xml'* in the base NOS3 Directory.
