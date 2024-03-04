@@ -22,7 +22,7 @@ Note that it is assumed telemetry messages are also within range without the 0x1
 * Electrical Power System (EPS)
   - Protocol(s): I2C
   - MSGID range: 0x191A - 0x191B
-  - Perf_IDs: 501
+  - Perf_IDs: 401
 * Fine Sun Sensors (FSS)
   - Protocol(s): SPI
   - MSGID range: 0x1920 - 0x1921
@@ -34,11 +34,11 @@ Note that it is assumed telemetry messages are also within range without the 0x1
 * Inertial Measurement Unit (IMU)
   - Protocol(s): CAN
   - MSGID range: 0x1925 - 0x1926
-  - Perf_IDs: 500, 501
+  - Perf_IDs: 530, 531
 * Magnetometer
   - Protocol(s): SPI
   - MSGID range: 0x192A - 0x192B
-  - Perf_IDs: 500, 501
+  - Perf_IDs: 540, 541
 * Radio
   - Protocol(s): Sockets
   - MSGID range: 0x1930 - 0x1931
@@ -54,11 +54,11 @@ Note that it is assumed telemetry messages are also within range without the 0x1
 * Star Tracker
   - Protocol(s): SpaceWire
   - MSGID range: 0x1935 - 0x1936
-  - Perf_IDs: 500
+  - Perf_IDs: 550
 * Synopsis
   - Protocol(s):
   - MSGID range: 0x18FC - 0x18FD
-  - Perf_IDs: 500
+  - Perf_IDs: 560
 * Torquers
   - Protocol(s): PWM via HWLIB's TRQ commands
   - MSGID range: 0x193A - 0x193B
