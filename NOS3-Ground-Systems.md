@@ -10,7 +10,8 @@ COSMOS is an open source ground system provided via OpenC3 (originally developed
 
 The link to a Ground Station is completed by two applications in cFS. These are the command ingest (CI) and telemetry output (TO) applications. In NOS3 these apps utilize UDP to communicate and are not meant for flight operations. Communications is further split between the Debug and Radio channels, which connect to different UDP ports, the former directly, the second through the Radio Component. The Debug CI and TO links are active by default, however Radio TO link is closed by default on start-up, but can be activated by sending a specific command packet. Commanding is done by using the Command Sender tool in COSMOS using the target named ‘CFS_RADIO’ with a single command to ‘TO_ENABLE_OUTPUT_CC’. Once sent, the TO app will reply stating that telemetry is enabled. This is demonstrated in the screenshot below. It should be noted that only telemetry listed in the ‘to_config.h’ will be captured. Additional telemetry can be appended as necessary.
 
-![COSMOS5RadioEnable](https://github.com/nasa/nos3/assets/77984549/052cb4a2-bb50-41de-96d7-4f2109fef7b6)
+![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/2bb9784c-2ac6-4572-96d4-715e3c49629b)
+
 
 All communications to, from, and internal to cFS are formatted using the CCSDS standard packet type with the secondary header enabled. This secondary header allows the specific command to be passed to the application specified in the primary header. COSMOS requires knowledge of these commands and telemetry structures to be able to construct and interpret them as needed. An example is provided below:
 
