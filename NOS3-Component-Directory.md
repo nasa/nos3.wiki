@@ -98,7 +98,7 @@ Note that it is assumed telemetry messages are also within range without the 0x1
 * sc - Stored Commands
   - Protocol(s): CCSDS
   - MSGID range: 0x18A9-0x18AB
-  - Perf_IDs: 35
+  - Perf_IDs: 37
 * sch - Scheduler
   - Protocol(s): CCSDS
   - MSGID range: 0x1895-0x1897
