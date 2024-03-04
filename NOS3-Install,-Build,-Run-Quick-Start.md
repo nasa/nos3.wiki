@@ -81,10 +81,9 @@ COSMOS may command cFS to send telemetry back to COSMOS by:
   3. Click `Send`
 
   _Note: In current versions of NOS3, this debug output should already be set up by default. However, to enable Radio Telemetry, follow the same steps 
-except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `127.0.0.1` and the `DEST_PORT` of `5011`, of whatever values fit your setup._ 
-
-    
-   ![COSMOS5RadioEnable](https://github.com/nasa/nos3/assets/77984549/cd0c795a-6af4-47dc-8f82-50167ea0907d)
+except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `'radio_sim'` and the `DEST_PORT` of `5011`, of whatever values fit your setup._ 
+   
+![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/faf31e18-865a-42dc-bfc1-baad58efdfd6)
 
 
 3. Notice under the _COSMOS Command and Telemetry Server_ Window that the following data fields update:
