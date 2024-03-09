@@ -1,6 +1,6 @@
-NOS3 supports OpenC3's COSMOS 5 Ground Software out of the box.
+NOS3 supports both Ball Aerospace's COSMOS 4 and OpenC3's COSMOS 5 Ground Software out of the box, with a parameter in the Master Config file to switch between them.
 
-# COSMOS
+# COSMOS 5
 
 COSMOS is an open source ground system provided via OpenC3 (originally developed by Ball Aerospace) ([COSMOS](https://docs.openc3.com/docs)) and is included with NOS3 to provide a ground station for the simulated spacecraft. COSMOS is installed in its default directory and run from gsw/cosmos.  The COSMOS interface is pictured below.
 
