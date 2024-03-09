@@ -2,7 +2,7 @@ NOS3 supports both Ball Aerospace's COSMOS 4 and OpenC3's COSMOS 5 Ground Softwa
 
 # COSMOS 4
 
-COSMOS 4 is an open source ground system developed by Ball Aerospace ([COSMOS 4] https://ballaerospace.github.io/cosmos-website/) and is included with NOS3 to provide a lightweight ground system for the simulated spacecraft. COSMOS 4 is installed in its default directory and run from gsw/cosmos. The COSMOS 4 Launcher, and the windows launched by the _COSMOS_ button are pictured below.
+COSMOS 4 is an open source ground system developed by Ball Aerospace ([COSMOS 4]https://ballaerospace.github.io/cosmos-website/) and is included with NOS3 to provide a lightweight ground system for the simulated spacecraft. COSMOS 4 is installed in its default directory and run from gsw/cosmos. The COSMOS 4 Launcher, and the windows launched by the _COSMOS_ button are pictured below.
 
 # COSMOS 5
 
