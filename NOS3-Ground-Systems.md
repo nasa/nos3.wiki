@@ -29,8 +29,9 @@ The link to a Ground Station is completed by two applications in cFS. These are 
 
 ![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/2bb9784c-2ac6-4572-96d4-715e3c49629b)
 
+# Packet Formatting
 
-All communications to, from, and internal to cFS are formatted using the CCSDS standard packet type with the secondary header enabled. This secondary header allows the specific command to be passed to the application specified in the primary header. COSMOS requires knowledge of these commands and telemetry structures to be able to construct and interpret them as needed. An example is provided below:
+All communications to, from, and internal to cFS, regardless of which Ground System you are using, are formatted using the CCSDS standard packet type with the secondary header enabled. This secondary header allows the specific command to be passed to the application specified in the primary header. COSMOS requires knowledge of these commands and telemetry structures to be able to construct and interpret them as needed. An example is provided below:
 
 ![COSMOS Command Structure](https://raw.githubusercontent.com/wiki/nasa/nos3/img/COSMOS-CNT-Structure.png)
 
