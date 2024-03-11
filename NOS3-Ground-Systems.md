@@ -29,6 +29,12 @@ The link to a Ground Station is completed by two applications in cFS. These are 
 
 ![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/2bb9784c-2ac6-4572-96d4-715e3c49629b)
 
+# Toggling Ground System
+
+The Ground System may be toggled using the `gsw` parameter in the nos3-mission.xml file in the cfg folder. `cosmos` will set it to COSMOS4, and `openc3` will set it to COSMOS 5. The screenshot below shows the default, COSMOS 4 configuration. Note that in order to switch, if you've run NOS3 previous on you VM, you need to run `make stop-gsw` before it will launch properly. This must be run before you run `make clean`, or else you'll need to remake, run `make stop-gsw`, then run `make clean`, `make prep`, `make`, and `make launch`, and you should have you desired ground system running.
+
+![NOS3GSWSwitchConfig](https://github.com/nasa/nos3/assets/77984549/a417bc3e-da34-4377-aad9-3ca707c6977b)
+
 # Packet Formatting
 
 All communications to, from, and internal to cFS, regardless of which Ground System you are using, are formatted using the CCSDS standard packet type with the secondary header enabled. This secondary header allows the specific command to be passed to the application specified in the primary header. COSMOS requires knowledge of these commands and telemetry structures to be able to construct and interpret them as needed. An example is provided below:
