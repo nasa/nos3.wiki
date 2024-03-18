@@ -96,6 +96,7 @@ except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `'radio_sim'
 ![COSMOS4EnableRadio](https://github.com/nasa/nos3/assets/77984549/8aef41b4-f0e2-4f4c-a134-04fd692b7c49)
 
 COSMOS 4 Radio Enable
+
 ![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/faf31e18-865a-42dc-bfc1-baad58efdfd6)
 
 COSMOS 5 Radio Enable
@@ -119,9 +120,14 @@ COSMOS 5 Command and Telemetry Server with Radio Enabled
   4. Telemetry packets may be viewed for other apps, once they are commanded to send telemetry
   5. Application telemetry fields which are stale are displayed in fuscia
   _Note: The same should apply for Radio, except go to `CFS_RADIO` instead of `CFS`_
-    
-   ![COSMOS5EVSMessageRouteEnable](https://github.com/nasa/nos3/assets/77984549/f3b89d98-d03d-48b9-ad09-cb21f3651d99)
 
+![COSMOS4EVSPacket](https://github.com/nasa/nos3/assets/77984549/3e74bb72-ee4a-409b-9a58-0f370e4d0c3d)
+
+COSMOS 4 EVS Packet
+
+![COSMOS5EVSMessageRouteEnable](https://github.com/nasa/nos3/assets/77984549/f3b89d98-d03d-48b9-ad09-cb21f3651d99)
+
+COSMOS 5 EVS Packet
 
 ### Reset
 
