@@ -64,9 +64,16 @@ In the NOS3 VM:
 
 ## Running COSMOS
 
-Once `make prep` is run, COSMOS 5 _NOS3 Web Interface_ will start. Once `make launch` is run, cFS and 42 will launch and link in to COSMOS.
+Once `make prep` is run, COSMOS 5 _NOS3 Web Interface_ will start. Once `make launch` is run, cFS and 42 will launch and link in to COSMOS. If using COSMOS 4, the COSMOS 4 GUI should launch during the make launch Script.
+
+![COSMOS4Launcher](https://github.com/nasa/nos3/assets/77984549/ac85514f-2ebe-4a64-92c1-a7fe48711990)
+COSMOS 4 Launcher
+
+![COSMOS4MainWindows](https://github.com/nasa/nos3/assets/77984549/be82eee8-8f0d-452b-b000-1227f4c59fe4)
+COSMOS 4 Main Windows
 
 ![COSMOS5OnStart](https://github.com/nasa/nos3/assets/77984549/8666436b-8b6d-4cb2-b6df-0853f917759f)
+COSMOS 5 Web UI
 
 COSMOS may command cFS to send telemetry back to COSMOS by:
 
@@ -83,6 +90,8 @@ COSMOS may command cFS to send telemetry back to COSMOS by:
   _Note: In current versions of NOS3, this debug output should already be set up by default. However, to enable Radio Telemetry, follow the same steps 
 except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `'radio_sim'` and the `DEST_PORT` of `5011`, of whatever values fit your setup._ 
    
+![COSMOS4EnableRadio](https://github.com/nasa/nos3/assets/77984549/8aef41b4-f0e2-4f4c-a134-04fd692b7c49)
+
 ![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/faf31e18-865a-42dc-bfc1-baad58efdfd6)
 
 
