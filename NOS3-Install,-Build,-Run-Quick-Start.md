@@ -67,12 +67,15 @@ In the NOS3 VM:
 Once `make prep` is run, COSMOS 5 _NOS3 Web Interface_ will start. Once `make launch` is run, cFS and 42 will launch and link in to COSMOS. If using COSMOS 4, the COSMOS 4 GUI should launch during the make launch Script.
 
 ![COSMOS4Launcher](https://github.com/nasa/nos3/assets/77984549/ac85514f-2ebe-4a64-92c1-a7fe48711990)
+
 COSMOS 4 Launcher
 
 ![COSMOS4MainWindows](https://github.com/nasa/nos3/assets/77984549/be82eee8-8f0d-452b-b000-1227f4c59fe4)
+
 COSMOS 4 Main Windows
 
 ![COSMOS5OnStart](https://github.com/nasa/nos3/assets/77984549/8666436b-8b6d-4cb2-b6df-0853f917759f)
+
 COSMOS 5 Web UI
 
 COSMOS may command cFS to send telemetry back to COSMOS by:
@@ -92,15 +95,24 @@ except go to `CFS_RADIO`, and run the command with the `DEST_IP` of `'radio_sim'
    
 ![COSMOS4EnableRadio](https://github.com/nasa/nos3/assets/77984549/8aef41b4-f0e2-4f4c-a134-04fd692b7c49)
 
+COSMOS 4 Radio Enable
 ![COSMOS_Radio_Activation](https://github.com/nasa/nos3/assets/77984549/faf31e18-865a-42dc-bfc1-baad58efdfd6)
 
+COSMOS 5 Radio Enable
 
 3. Notice under the _COSMOS Command and Telemetry Server_ Window that the following data fields update:
   1. `Bytes Tx` and `Cmd Pkts` should change from 0 to a positive number
   2. `Bytes Rx` and `Tlm Pkts` should start counting up as telemetry is received
-       ![COSMOS5OnConnect](https://github.com/nasa/nos3/assets/77984549/839807bc-e17f-4f03-8050-50d7591d8c42)
 
-4. From the _NOS3 Web Interface_, open the COSMOS _Packet Viewer_:
+![COSMOS4CmdTlmConsoleRadioEnabled](https://github.com/nasa/nos3/assets/77984549/0ca4075c-ee6a-4238-a15d-ba56bc5767df)
+
+COSMOS 4 Command and Telemetry Server with Radio Enabled
+
+![COSMOS5OnConnect](https://github.com/nasa/nos3/assets/77984549/839807bc-e17f-4f03-8050-50d7591d8c42)
+
+COSMOS 5 Command and Telemetry Server with Radio Enabled
+
+4. From the _NOS3 Web Interface_ or _COSMOS GUI_, open the COSMOS _Packet Viewer_:
   1. In the _Packet Viewer_ Window, select _Target_ to be `CFS`
   2. Select _Packet_ to be `CFE_EVS_PACKET`
   3. Scroll to see the _MESSAGE_ field live updates (line 16)
