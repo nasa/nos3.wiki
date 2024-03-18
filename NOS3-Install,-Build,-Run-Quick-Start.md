@@ -133,3 +133,4 @@ COSMOS 5 EVS Packet
 
 1. To exit the simulation, run make stop in the nos3 directory from the terminal
 2. To build NOS3 from the repository baseline, first run `make clean` and then run make launch
+3. If you plan to switch ground software between COSMOS 4 and COSMOS 5, be sure to run `make stop-gsw` *before* running `make clean` and `make prep`
