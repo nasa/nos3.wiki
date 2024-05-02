@@ -2,6 +2,8 @@
 
 ## Overview
 
+>Igniter is installed and displayed via `make prep` and can be brought back up via `make igniter`.
+
     Igniter is a tool for NOS3 that provides a simple Graphical User Interface to manage NOS3 Configurations, Components, Apps, and the like to allow the user to customize the simulator to use only the components and apps they want or need. It also allows users to configure different spacecraft in a constellation differently if that is desired. One can load a configuration file, and then edit each spacecraft's configuration separately in the GUI if they desire. Igniter is split into 3 main views: the Configuration Tab, the Build Tab, and the Launch Tab.
 
 ### The Configution Tab
@@ -27,7 +29,7 @@
 
 ### The Build Tab
 
-    The Build Tab allows the user to clean or build the flight software, ground software, or the simulator parameters separately - or all of them together - at the push of a button. It will open a terminal window to execute the command, then close it afterwards.
+    The Build Tab allows the user to clean or build the flight software, ground software, or the simulator parameters separately - or all of them together - at the push of a button. It will open a terminal window to execute the command, then returns a prompt instructing the user to press ENTER to close.
 
 *NOTE: In Future Versions, the terminal output will be viewable in the console output section of this tab.*
 
@@ -37,8 +39,6 @@
 
     The Launch Tab allows the user to launch and stop the simulation with the buttons at the top of the pane without having to utilize the terminal.
 
-*NOTE: In Future Versions, the Time Driver Output will display on this tab in the console output tab. The options below that pane will allow the user to specify a run time for the simulator in seconds, or to set a time for the simulator to automatically pause. This time is based on the system time for your machine, which is in UTC on the NOS3 VM.*
-
-*The Simulator may also be paused or resumed manually with the buttons at the bottom of the pane.*
+*NOTE: In Future Versions, the Time Driver Output will display on this tab in the console output tab. The options below that pane will allow the user to specify a run time for the simulator in seconds, or to set a time for the simulator to automatically pause. This time is based on the system time for your machine, which is in UTC on the NOS3 VM. The Simulator will also be able to be paused or resumed manually with the buttons at the bottom of the pane.*
 
 ![IgniterLaunchTab](https://github.com/nasa/nos3/assets/77984549/3d377d0c-a6cc-415b-8aeb-306b6401ad61)
