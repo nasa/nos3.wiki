@@ -23,6 +23,7 @@ NOS3 serves as a baseline architecture for satellite missions, offering a robust
 - [NOS3 cFS Development](https://github.com/nasa/nos3/wiki/NOS3-cFS-Development)
 - [NOS3 Component Directory](https://github.com/nasa/nos3/wiki/NOS3-Component-Directory)
 - [NOS3 Component Development Flow](https://github.com/Isaacs740/nos3/wiki/Component-Development-Flow)
+- [NOS3 Custom cFS Table Development](https://github.com/nasa/nos3/wiki/Custom-cFS-Table-Guide)
 - [NOS3 OIPP](https://github.com/nasa/nos3/wiki/NOS3-OIPP)
 - [CryptoLib](https://github.com/Isaacs740/nos3/wiki/CryptoLib)
 - [NOS3 Igniter](https://github.com/nasa/nos3/wiki/NOS3-Igniter)
