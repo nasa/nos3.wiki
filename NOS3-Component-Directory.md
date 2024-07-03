@@ -63,6 +63,10 @@ Note that it is assumed telemetry messages are also within range without the 0x1
   - Protocol(s): PWM via HWLIB's TRQ commands
   - MSGID range: 0x193A - 0x193B
   - Perf_IDs: 505
+* Thrusters
+  - Protocol(s):  UART
+  - MSGID range: 0x18EA - 0x18EB
+  - Perf IDs: 508
 
 ## cFS App Information
 High level reference information has been compiled for the various cFS Applications.
