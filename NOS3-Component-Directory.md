@@ -2,7 +2,7 @@ NOS3 provides a baseline set of generic components in order to provide an exampl
 
 ## Component Information
 High level reference information has been compiled for the various components.
-Note that it is assumed telemetry messages are also within range without the 0x1XXX indicating a command.
+Note that it is assumed telemetry messages are also within range, but just follow the form 0x0XXX opposed to 0x1XXX for command MIDs.
 * Attitude Determination and Control System (ADCS)
   - Protocol(s): N/A
   - MSGID range: 0x1940 - 0x194F
