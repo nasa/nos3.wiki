@@ -85,6 +85,10 @@ During mission operation, NOS3 can continue to be used for several purposes. It 
 
 NOS3 isn't a substitute for hardware testing, just a tool to augment the number of types of tests possible. The component development flow includes the development of a standalone checkout application that can more rapidly be developed, deployed, and tested on hardware. The flight software will use the same functions and code developed and tested through that process allowing focus to shift to data flow and system level tests cleanly.
 
+## How is NOS3 classified?
+
+According to the [NASA Software Classification guidelines](https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PR_7150_002D_&page_name=AppendixD), NOS3 is Class D software, since it is used to support both engineering development and mission planning. More information about NASA software classification can be found [here](https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPR&c=7150&s=2D).
+
 # FAQ
 
 1. How do I login to the NOS3 virtual machine?
