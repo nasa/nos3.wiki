@@ -104,3 +104,5 @@ According to the [NASA Software Classification guidelines](https://nodis3.gsfc.n
 5. Why does cFS constantly crash on start-up and/or force me to restart my PC to rerun?
     - NASA's cFS is safety-critical flight software. Make sure you are building your applications to specification and that you are properly using the PSP and OSAL calls from within your apps.
     - It is best to **_not_** run cFS as sudo. If you are doing this, make sure you have configured for your host or are providing appropriate run-time arguments with cFS.
+6. Can NOS3 be run across multiple computers?
+    - Yes - the satellite and ground software can be split apart and run on their own VMs. The instructions can be found [here](https://github.com/nasa/nos3/wiki/NOS3-Build-and-Run-on-Multiple-VMs).
