@@ -18,7 +18,7 @@ On the host computer:
   
 4. `git checkout dev`
   
-5. Clone the submodules with `git submodule init` and `git submodule update`
+5. Clone the submodules with `git submodule update --init --recursive`
   
   ### Provision
   
