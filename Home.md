@@ -10,4 +10,4 @@ NOS3 serves as a baseline architecture for satellite missions, offering a robust
 
 # Documentation
 
-Please refer to the following link for NOS3 Documentation: [Read_The_Docs](https://nos3.readthedocs.io/en/latest/)
+Please refer to the following link for NOS3 Documentation: [NOS3 - ReadTheDocs](https://nos3.readthedocs.io/en/latest/)
